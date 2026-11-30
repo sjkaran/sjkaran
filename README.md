@@ -1,9 +1,13 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Shubhrajit Karan, learning by building stuff" />
+<img src="assets/header.svg" width="100%" alt="Shubhrajit Karan, learning by building stuff. A marble thinker codes on a laptop." />
 
-<a href="https://sjkaran.github.io/portfolio/"><img src="assets/btn-portfolio.svg" height="46" alt="Open my portfolio" /></a>
-&nbsp;
+<br/>
+
+<a href="https://sjkaran.github.io/portfolio/"><img src="assets/portal.svg" width="100%" alt="Step inside my portfolio" /></a>
+
+<br/>
+
 <a href="mailto:sjkaran05@gmail.com"><img src="assets/btn-mail.svg" height="46" alt="Say hello by email" /></a>
 
 <br/><br/>
@@ -16,7 +20,7 @@
 
 <br/>
 
-<a href="https://github.com/sjkaran/smart-Qr-attendance-system"><img src="assets/qr.svg" width="100%" alt="Dynamic QR attendance: a QR code that changes every 0.5 seconds" /></a>
+<a href="https://github.com/sjkaran/smart-Qr-attendance-system"><img src="assets/qr.svg" width="100%" alt="Dynamic QR attendance: a cupid aims at a QR code that changes every 0.5 seconds" /></a>
 
 <br/>
 
@@ -35,6 +39,6 @@
 
 <img src="https://raw.githubusercontent.com/sjkaran/sjkaran/output/snake.svg" width="100%" alt="Contribution graph eaten by a snake" />
 
-<img src="assets/footer.svg" width="100%" alt="Thanks for stopping by" />
+<img src="assets/footer.svg" width="100%" alt="Two hands reaching toward each other. Thanks for stopping by." />
 
 </div>
