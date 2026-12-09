@@ -12,7 +12,7 @@
 
 <br/><br/>
 
-<img src="assets/now.svg" width="100%" alt="Building Campus-cod and LiveliHood. Learning natural language processing and sound devices. Ask me about Python and tkinter." />
+<img src="assets/now.svg" width="100%" alt="Building Campus-cod and LiveliHood. Learning natural language processing and sound devices. Ask me about software Engineering using python." />
 
 <br/><br/>
 
