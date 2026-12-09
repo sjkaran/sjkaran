@@ -30,12 +30,7 @@
 
 <img src="assets/stack.svg" width="100%" alt="Toolbox: PyTorch, TensorFlow, OpenCV, Whisper, librosa, vosk, Python, C, Java, Django, FastAPI, Flask, Flutter and more" />
 
-<br/><br/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sjkaran&show_icons=true&hide_border=true&bg_color=040705&title_color=5FD3A0&icon_color=2F8F63&text_color=C9F5E0" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sjkaran&layout=compact&hide_border=true&bg_color=040705&title_color=5FD3A0&text_color=C9F5E0" alt="Top languages" />
-
-<br/><br/>
+<br/>
 
 <img src="https://raw.githubusercontent.com/sjkaran/sjkaran/output/snake.svg" width="100%" alt="Contribution graph eaten by a snake" />
 
